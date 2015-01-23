@@ -8,7 +8,7 @@ In order to use the iShield Arduino Library you should clone this repo to your c
 Try it and clone the iShield project, it is ready to use!
 https://codebender.cc/sketch:72280
 
-# About iShield
+### About iShield
 
 iShield was crafted with love by [@viccarre](https://twitter.com/viccarre). The objective of this project is to encourage makers and Arduino fans to build cool projects using your iPhone or iOS device. Feel free to give some feedback and please don't forget to share this project with others.
 
