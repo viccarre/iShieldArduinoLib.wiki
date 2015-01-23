@@ -1,7 +1,6 @@
 [Home](https://github.com/viccarre/iShieldArduinoLib/wiki)
 
-Getting started
+## Gettin Started
 * What do you need?
-* More stuff
-
-* [Buttons and Switches](https://github.com/viccarre/iShieldArduinoLib/wiki/Buttons-and-Switches)
+* Set up the Arduino project
+* Using Codebender (recomended)
