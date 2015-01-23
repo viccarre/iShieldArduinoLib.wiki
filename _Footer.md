@@ -1,1 +1,1 @@
-This is the footer.
+ Copyright © 2015 @viccarre
