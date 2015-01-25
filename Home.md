@@ -1,5 +1,7 @@
 Welcome to the **iShield Arduino Library** wiki!
 
+![](http://41.media.tumblr.com/656702bb1a3b9fdfd807a7f32c42c348/tumblr_nipm8pdmna1soelcoo1_540.jpg)
+
 In this section you going to find all the information you need to create your first project using iShield. 
 Remember, iShield has two parts, the **iOS App**, and the **Arduino iShield Library**. Also you should have the **BLE Shield** from Red Bear Labs ([here is the link](http://redbearlab.com/buy/)).
 
