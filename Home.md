@@ -41,6 +41,29 @@ You are ready to create your own project with iShield.
 
 Read in the documentation how to use the other components.
 
+##Using
+
+You can see in the previous project an object called `iShield myiShield`. This is the most important variable in our project and it allow us to use all the methods of the library. You can declare the iShield object in the heap as a globlal variable.  
+
+In the `void setup()` init the BLE Library.
+
+```
+void setup()
+{
+  // Init. and start BLE library.
+  ble_begin();
+}
+```
+
+In the void `loop()` section we use the `getInbox()` to listen messages from the iOS device.
+
+```
+void loop()
+{
+    myiShield.getInbox();
+}
+```
+
 ### About iShield
 
 iShield was crafted with love by [@viccarre](https://twitter.com/viccarre). The objective of this project is to encourage makers and Arduino fans to build cool projects using your iPhone or iOS device. Feel free to give some feedback and please don't forget to share this project with others.
