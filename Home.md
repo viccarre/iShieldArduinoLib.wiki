@@ -66,4 +66,4 @@ void loop()
 
 ### About iShield
 
-iShield was crafted with love by [@viccarre](https://twitter.com/viccarre). The objective of this project is to encourage makers and Arduino fans to build cool projects using your iPhone or iOS device. Feel free to give some feedback and please don't forget to share this project with others.
+iShield was crafted with love by [@viccarre](https://twitter.com/viccarre). The objective of this project is to encourage makers and Arduino fans to build cool projects using their iPhone or iOS device. Feel free to give some feedback and please don't forget to share this project with others.
