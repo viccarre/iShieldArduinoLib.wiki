@@ -1,3 +1,4 @@
 ## [Home](https://github.com/viccarre/iShieldArduinoLib/wiki)
 
 ### [Buttons and Switches](https://github.com/viccarre/iShieldArduinoLib/wiki/Buttons-and-Switches)
+### [Keypad](https://github.com/viccarre/iShieldArduinoLib/wiki/Keypad)
