@@ -1,6 +1,6 @@
 # Description 
 
-This section contais 5 sliders to send data between 0 and 100. Every slider send the data when its value has changed. Every slider has its own Arduino method.
+This section contains 5 sliders to send data between 0 and 100. Every slider sends data when its value has changed. Every slider has its own Arduino method.
 
 **Functions**
 
@@ -25,7 +25,7 @@ myiShield.getSliderEValue()
 
 **Returns**
 
-Short value.
+Short value between 0 and 100;
 
 **Parameters**
 
