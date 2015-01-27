@@ -46,9 +46,9 @@ void setup()
 
 void loop()
 {
-        myiShield.getInbox();
+    myiShield.getInbox();
         
-        Serial.print("Red Value:");
+    Serial.print("Red Value:");
 	Serial.println(myiShield.getRedValue());
 	Serial.print("Green Value:");
 	Serial.println(myiShield.getGreenValue());
