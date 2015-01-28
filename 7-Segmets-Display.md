@@ -46,12 +46,11 @@ void setup()
 
 void loop()
 {
-        ¡
 	    myiShield.SevenSegmentsSetChar('1');
  	delay(1000);
 	    myiShield.SevenSegmentsSetChar('2');
 	delay(1000);
-            myiShield.SevenSegmentsSetChar('3');
+        myiShield.SevenSegmentsSetChar('3');
 	delay(1000);
 	    myiShield.SevenSegmentsSetChar('4');
 	delay(1000);
