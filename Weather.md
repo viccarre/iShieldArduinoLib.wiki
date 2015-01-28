@@ -46,8 +46,6 @@ void setup()
 
 void loop()
 {
-        myiShield.getInbox();
-        
 	myiShield.setTemperature(15);
 	myiShield.setHumidity(23);
 	
