@@ -69,10 +69,10 @@ void loop()
 iShield was crafted with love by [@viccarre](https://twitter.com/viccarre). The objective of this project is to encourage makers and Arduino fans to build cool projects using their iPhone or iOS device. Feel free to give some feedback and please don't forget to share this project with others.
 
 
-### License
+## License
 The MIT License (MIT)
 
-Copyright (c) [year] [fullname]
+Copyright (c) 2015 Victor Carreño
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
