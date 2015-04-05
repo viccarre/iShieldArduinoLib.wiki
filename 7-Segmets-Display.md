@@ -5,16 +5,14 @@ This section contains a vitual 7 Segments Display so you can display numbers on 
 **Functions**
 
 ```
-void setTemperature(int temp)
-void setHumidity(int hum)
+void SevenSegmentsSetChar(char myChar);
 
 ```
 
 **Syntax**
 
 ```
-myiShield.setTemperature(int temp)
-myiShield.setHumidity(int hum)
+myiShield.SevenSegmentsSetChar(char number);
 
 ```
 
@@ -24,7 +22,7 @@ None
 
 **Parameters**
 
-Int value
+char value
 
 **Example**
 
