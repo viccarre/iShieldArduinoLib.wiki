@@ -11,4 +11,5 @@
 ### [Analog Signals](https://github.com/viccarre/iShieldArduinoLib/wiki/Reading-Analog-Signals)
 ### [Accelerometer](https://github.com/viccarre/iShieldArduinoLib/wiki/Accelerometer)
 ### [Console](https://github.com/viccarre/iShieldArduinoLib/wiki/Console)
+### [Gauge](https://github.com/viccarre/iShieldArduinoLib/wiki/Gauge)
 
