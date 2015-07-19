@@ -21,24 +21,6 @@ A message will appear to inform you that you will have to follow the Codebender 
 Try it and clone the iShield project, it is ready to use! (just select the right port and the right board)<br>
 https://codebender.cc/sketch:72280
 
-## Quick Start with Arduino IDE
-
-**Step 1 - Follow the Instructions of Redbear Labs to setup the Arduino IDE** <br>
-http://redbearlab.com/getting-started-bleshield/
-
-**Step 2 - Clone the iShield Arduino Lib repo in your computer**<br>
-https://github.com/viccarre/iShieldArduinoLib
-
-**Step 3 - Open the Demo.ino file**<br>
-In the Demo folder, search for the Demo.ino file and open it with the Arduino IDE. Just need to double click the project.
-
-**Step 4 - Run the project in your Ardhino**<br>
-You should have connected your BLE Shield to your Arduino. In the Arduino IDE select the right port and the right board and then upload the code to the board. Open the "Serial Monitor".
-
-**Step 5 - Open the iOS App**<br>
-Then press connect and select "Buttons and Switches", press any button and see the "Serial Monitor" logs.
-You are ready to create your own project with iShield.
-
 Read in the documentation how to use the other components.
 
 ##Using
