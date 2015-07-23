@@ -44,9 +44,10 @@ void setup()
 
 void loop()
 {
-    val = (analogRead(potPin)/4);
-    Serial.println(val);
-    myiShield.setGaugeValue(val);
+  for(int i = 0;i<256;i++){
+     myiShield.setGaugeValue(i);
+     delay(100);
+  }
 	
 }
 ```
